@@ -15,6 +15,10 @@
 
 * [Loom](https://colab.research.google.com/) : Screen-Record and Share.
 
+* [Loom](https://www.gitkraken.com/) : Screen-Record and Share.
+
+
+
 ***
 
 
